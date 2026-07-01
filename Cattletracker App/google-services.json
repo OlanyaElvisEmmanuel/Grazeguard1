@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "185418952550",
+    "project_id": "grazeguard-3e47d",
+    "storage_bucket": "grazeguard-3e47d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185418952550:android:0c2583b724ec9a40a562a7",
+        "android_client_info": {
+          "package_name": "com.grazeguard.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmGyPvRvRjoS8-R3KwSFer8JBLMox8hkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
